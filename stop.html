@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Watch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            height:100vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color: bisque;
+            font-family: "Patrick Hand", cursive;
+        }
+        .main{
+            width:320px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid gray;
+            border-radius: 15px;
+            background-color: white;
+        }
+        h2 {
+            margin-bottom: 25px;
+        }
+
+        #display {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+        #one {
+            background-color: green;
+        }
+
+        #two {
+            background-color: red;
+        }
+
+        #three {
+            background-color: blue;
+        }
+
+        #four {
+            background-color: brown;
+        }
+
+        h4 {
+            margin: 20px 0 10px;
+        }
+
+        #laps {
+            width: 100%;
+            height: 150px;
+            border: 2px solid gray;
+            border-radius: 10px;
+            overflow-y: auto;
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="main">
+        <h2>Stop Watch</h2>
+        <br>
+        <div id="display">00:00:00:00</div>
+        <br>
+        <div>
+            <button id="one">start</button>
+            <button id="two">stop</button>
+            <button id="three">reset</button>
+            <button id="four">lap</button>
+        </div>
+        <br>
+        <h4>Laps</h4>
+        <div id="laps"></div>
+    </div>
+    <script src="stop.js"></script>
+</body>
+</html>
